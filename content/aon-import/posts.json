@@ -86,5 +86,19 @@
     "targetSha256": "09dba4f78de59bbf2a24373bd1fb183d887adeccea79674ba7201bf3683e4257",
     "articleContentPreserved": true,
     "externalImageUrls": []
+  },
+  {
+    "slug": "adams-acl-rehabilitation",
+    "title": "ACL 재건술 후 재활, 날짜와 회복을 함께 봅니다",
+    "category": "운동과 복귀",
+    "publishedAt": "2026-07-29",
+    "author": "에이온 재활운동센터",
+    "sourceUrl": "https://kjp9204-oss.github.io/aonrehabcenter/posts/adams-acl-rehabilitation.html",
+    "url": "https://kjp9204-oss.github.io/handphysio/#read/aon-adams-acl-rehabilitation",
+    "path": "posts/adams-acl-rehabilitation.html",
+    "sourceSha256": "78ac60ac2c2160e24fdb9548d4d4913618970d372976fdf2f5f72118ae3bea58",
+    "articleContentPreserved": true,
+    "externalImageUrls": [],
+    "note": "2026-11-20 이관. 원문에서 4곳만 수정(캡션 표현, 센터 고지 문구, Panther 서지 교체, 에이온 목록 링크 삭제)."
   }
 ]
