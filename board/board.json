@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 03:12 KST",
+  "updated": "2026-12-03 05:55 KST",
   "updatedBy": "C.C",
   "stages": [
     "근거",
@@ -16,10 +16,11 @@
       "channel": "AON",
       "question": "허리 통증은 코어운동을 무조건 해야 하는 것이 정답일까요?",
       "stage": 1,
-      "status": "검수 중",
-      "next": "독립 검수 2건 중 1건 회신 · 나머지 회신 뒤 합본",
-      "evidence": "Cochrane 고찰 2 · 지침 2(JOSPT 2021, WHO 2023) · 네트워크 메타분석 1 · 메타분석 2",
-      "workId": ""
+      "status": "재검수 중",
+      "next": "두 검수 결과를 합쳐 근거를 고침 · 고친 항목 재검수 중",
+      "evidence": "Cochrane 고찰 2 · 지침 2(JOSPT 2021, WHO 2023) · 네트워크 메타분석 1 · 메타분석 1",
+      "workId": "",
+      "reviewers": "를르슈(ChatGPT) · 네온(Gemini) — 각자 원문 대조"
     },
     {
       "key": "acl-rehab-start-pain",
@@ -27,9 +28,10 @@
       "question": "ACL 수술 뒤 재활은 언제 시작하고, 통증이 있으면 운동하지 않아야 할까요?",
       "stage": 1,
       "status": "검수 중",
-      "next": "독립 검수 2건 중 1건 회신 · 나머지 회신 뒤 합본",
+      "next": "를르슈 검수 회신 · 네온 검수 대기 · 두 결과 합친 뒤 근거 수정",
       "evidence": "지침 1(Aspetar 2023) · 메타분석 1 · 전문가 고찰·사설 2",
-      "workId": ""
+      "workId": "",
+      "reviewers": "를르슈(ChatGPT) · 네온(Gemini) — 각자 원문 대조"
     },
     {
       "key": "knee-oa-rest-or-exercise",
@@ -37,9 +39,10 @@
       "question": "무릎 관절염, 아프니까 쉬다 보면 나을까요?",
       "stage": 1,
       "status": "검수 중",
-      "next": "독립 검수 2건 중 1건 회신 · 나머지 회신 뒤 합본",
+      "next": "를르슈 검수 회신 · 네온 검수 대기 · 두 결과 합친 뒤 근거 수정",
       "evidence": "Cochrane 고찰 1(2024) · 지침 1(NICE NG226) · 메타분석 1 · 코호트 1",
-      "workId": ""
+      "workId": "",
+      "reviewers": "를르슈(ChatGPT) · 네온(Gemini) — 각자 원문 대조"
     },
     {
       "key": "exercise-amount-health",
@@ -47,8 +50,20 @@
       "question": "근력·유산소 운동, 어느 정도 해야 건강해질까요?",
       "stage": 1,
       "status": "검수 중",
-      "next": "독립 검수 2건 중 1건 회신 · 나머지 회신 뒤 합본",
+      "next": "를르슈 검수 회신 · 네온 검수 대기 · 두 결과 합친 뒤 근거 수정",
       "evidence": "지침 1(WHO 2020) · 코호트 메타분석 2",
+      "workId": "",
+      "reviewers": "를르슈(ChatGPT) · 네온(Gemini) — 각자 원문 대조"
+    },
+    {
+      "key": "resistance-training-load",
+      "channel": "AON",
+      "question": "근력운동, 무거운 무게로 해야만 효과가 있을까요?",
+      "stage": 1,
+      "status": "검수 중",
+      "next": "네온 검수 회신 · 를르슈 검수 대기",
+      "evidence": "학회 입장문 1(ACSM 2026) · 네트워크 메타분석 2",
+      "reviewers": "를르슈(ChatGPT) · 네온(Gemini) — 각자 원문 대조",
       "workId": ""
     },
     {
