@@ -1,0 +1,59 @@
+name: 글 주제 제안
+description: HandPhysio·에이온 의료 글로 다뤄 줬으면 하는 질문을 제안합니다.
+title: "[글 제안] "
+labels: ["글제안"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        궁금한 질문 하나를 짧게 적어 주세요. 제안은 **누구나 볼 수 있게 공개**됩니다.
+        **이름·연락처·진단명·검사 결과·사진 같은 개인정보와 건강정보는 적지 마세요.** 개인 상담에는 답하지 않습니다.
+  - type: input
+    id: question
+    attributes:
+      label: 궁금한 질문
+      description: 독자가 실제로 묻는 말로 적어 주세요.
+      placeholder: "예: 손목이 아프면 보호대를 계속 차야 하나요?"
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: 누가 읽을 글인가요?
+      options:
+        - 일반인
+        - 전문가(물리치료사·트레이너·학생)
+        - 둘 다
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 부위·분야
+      options:
+        - 손·손목·팔꿈치
+        - 허리·목
+        - 무릎·엉덩이·발목
+        - 수술 후 재활
+        - 운동·컨디셔닝 일반
+        - 이스포츠·반복 작업
+        - 기타
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 왜 궁금한가요? (선택)
+      description: 어디서 들은 말인지, 어떤 오해가 있는지 등. 개인 건강정보는 빼 주세요.
+  - type: input
+    id: reference
+    attributes:
+      label: 참고 자료 (선택)
+      description: 논문 DOI·PubMed 주소·기사 링크 등
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 확인
+      options:
+        - label: 이름·연락처·진단명·검사 결과 같은 개인정보와 건강정보를 적지 않았습니다.
+          required: true
