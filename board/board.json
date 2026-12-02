@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 06:05 KST",
+  "updated": "2026-12-03 06:30 KST",
   "updatedBy": "C.C",
   "stages": [
     "근거",
@@ -38,9 +38,9 @@
       "channel": "AON",
       "question": "무릎 관절염, 아프니까 쉬다 보면 나을까요?",
       "stage": 1,
-      "status": "검수 중",
-      "next": "를르슈 검수 회신 · 네온 검수 대기 · 두 결과 합친 뒤 근거 수정",
-      "evidence": "Cochrane 고찰 1(2024) · 지침 1(NICE NG226) · 메타분석 1 · 코호트 1",
+      "status": "재검수 중",
+      "next": "두 검수 결과를 합쳐 근거를 고침 · 고친 항목 재검수 중",
+      "evidence": "Cochrane 고찰 1(2024) · 지침 2(NICE NG226, ACR 2019) · 코호트 1",
       "workId": "",
       "reviewers": "를르슈(ChatGPT) · 네온(Gemini) — 각자 원문 대조"
     },
@@ -49,9 +49,9 @@
       "channel": "AON",
       "question": "근력·유산소 운동, 어느 정도 해야 건강해질까요?",
       "stage": 1,
-      "status": "검수 중",
-      "next": "를르슈 검수 회신 · 네온 검수 대기 · 두 결과 합친 뒤 근거 수정",
-      "evidence": "지침 1(WHO 2020) · 코호트 메타분석 2",
+      "status": "재검수 중",
+      "next": "두 검수 결과를 합쳐 근거를 고침 · 고친 항목 재검수 중",
+      "evidence": "지침 1(WHO 2020) · 코호트 메타분석 2 · 장기 코호트 1",
       "workId": "",
       "reviewers": "를르슈(ChatGPT) · 네온(Gemini) — 각자 원문 대조"
     },
