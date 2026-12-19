@@ -19,7 +19,8 @@
       "status": "검수 중",
       "next": "독립 검수 2건 중 1건 회신 · 나머지 회신 뒤 합본",
       "evidence": "Cochrane 고찰 2 · 지침 2(JOSPT 2021, WHO 2023) · 네트워크 메타분석 1 · 메타분석 2",
-      "workId": ""
+      "workId": "",
+      "reviewers": "를르슈(ChatGPT) · 네온(Gemini)"
     },
     {
       "key": "acl-rehab-start-pain",
@@ -29,7 +30,8 @@
       "status": "검수 중",
       "next": "독립 검수 2건 중 1건 회신 · 나머지 회신 뒤 합본",
       "evidence": "지침 1(Aspetar 2023) · 메타분석 1 · 전문가 고찰·사설 2",
-      "workId": ""
+      "workId": "",
+      "reviewers": "를르슈(ChatGPT) · 네온(Gemini)"
     },
     {
       "key": "knee-oa-rest-or-exercise",
@@ -39,7 +41,8 @@
       "status": "검수 중",
       "next": "독립 검수 2건 중 1건 회신 · 나머지 회신 뒤 합본",
       "evidence": "Cochrane 고찰 1(2024) · 지침 1(NICE NG226) · 메타분석 1 · 코호트 1",
-      "workId": ""
+      "workId": "",
+      "reviewers": "를르슈(ChatGPT) · 네온(Gemini)"
     },
     {
       "key": "exercise-amount-health",
@@ -49,7 +52,8 @@
       "status": "검수 중",
       "next": "독립 검수 2건 중 1건 회신 · 나머지 회신 뒤 합본",
       "evidence": "지침 1(WHO 2020) · 코호트 메타분석 2",
-      "workId": ""
+      "workId": "",
+      "reviewers": "를르슈(ChatGPT) · 네온(Gemini)"
     },
     {
       "key": "hand-cross-education",
